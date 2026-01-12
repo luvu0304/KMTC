@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고려해운</title>
+
+    <!-- 웹폰트 -->
+    <style>
+       @import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap');
+    </style>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/main.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+    window.addEventListener('load', function () {
+        AOS.init();
+    });
+    </script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><a href="#"><img src="img/logo.png" alt="KMTC"></a></div>
+
+            <ul class="gnb">
+                <li>
+                    <a href="#">회사소개</a>
+                    <ol class="sub_menu">
+                        <li><a href="#">개요</a></li>
+                        <li><a href="#">CEO 인사말</a></li>
+                        <li><a href="#">연혁</a></li>
+                        <li><a href="#">비전</a></li>
+                        <li><a href="#">조직도</a></li>
+                    </ol>
+                </li>
+                <li>
+                    <a href="#">서비스 항로</a>
+                    <ol class="sub_menu">
+                        <li><a href="#">중동/인도/아프리카</a></li>
+                        <li><a href="#">한/일</a></li>
+                        <li><a href="#">한/중/일</a></li>
+                        <li><a href="#">한/중</a></li>
+                        <li><a href="#">북미/남미</a></li>
+                    </ol>
+                </li>
+                <li>
+                    <a href="#">채용정보</a>
+                    <ol class="sub_menu">
+                        <li><a href="#">육상직 채용</a></li>
+                        <li><a href="#">해상직 채용</a></li>
+                    </ol>
+                </li>
+                <li>
+                    <a href="#">화물정보</a>
+                    <ol class="sub_menu">
+                        <li><a href="#">선박 정보</a></li>
+                        <li><a href="#">컨테이너 정보</a></li>
+                    </ol>
+                </li>
+                <li>
+                    <a href="#">네트워크</a>
+                    <ol class="sub_menu">
+                        <li><a href="#">국내지점/사무소</a></li>
+                        <li><a href="#">해외법인</a></li>
+                        <li><a href="#">해외대리점</a></li>
+                        <li><a href="#">관계사</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ol>
+                </li>
+                <li>
+                    <a href="#">전자공고</a>
+                </li>
+            </ul>
+
+            <ul class="right_gnb">
+                <li class="language">
+                    <div><img src="img/language.png" alt="언어변경"></div>
+                    <div><img src="img/h_arrow.png" alt="더보기"></div>
+                </li>
+                <li class="e-kmtc"><a href="#"><img src="img/icon_lang_eng.png" alt="e-KMTC"></a></li>
+
+                <li class="ham_menu"><img src="img/ham_menu.png" alt="모바일 메뉴"></li>
+            </ul>
+
+            <div class="mo_menu">
+                <ul class="mo_top">
+                    <li class="logo"><img src="img/logo.png" alt="KMTC"></li>
+                    <li class="close"><img src="img/close.png" alt="닫기"></li>
+                </ul>
+                <div class="mo_list">
+                    <div class="log_in">
+                        <p>로그인 해주세요</p>
+                        <div><img src="img/arrow_right.png" alt="더보기"></div>
+                    </div>
+                    <ul class="mo_main">
+                        <li>
+                            <a href="#">회사소개</a>
+                            <ol class="mo_sub">
+                                <li><a href="#">개요</a></li>
+                                <li><a href="#">CEO 인사말</a></li>
+                                <li><a href="#">연혁</a></li>
+                                <li><a href="#">비전</a></li>
+                                <li><a href="#">조직도</a></li>
+                            </ol>
+                        </li>
+                        <li>
+                            <a href="#">서비스 항로</a>
+                            <ol class="mo_sub">
+                                <li><a href="#">중동/인도/아프리카</a></li>
+                                <li><a href="#">한/일</a></li>
+                                <li><a href="#">한/중/일</a></li>
+                                <li><a href="#">한/중</a></li>
+                                <li><a href="#">북미/남미</a></li>
+                            </ol>
+                        </li>
+                        <li>
+                            <a href="#">채용정보</a>
+                            <ol class="mo_sub">
+                                <li><a href="#">육상직 채용</a></li>
+                                <li><a href="#">해상직 채용</a></li>
+                            </ol>
+                        </li>
+                        <li>
+                            <a href="#">화물정보</a>
+                            <ol class="mo_sub">
+                                <li><a href="#">선박 정보</a></li>
+                                <li><a href="#">컨테이너 정보</a></li>
+                            </ol>
+                        </li>
+                        <li>
+                            <a href="#">네트워크</a>
+                            <ol class="mo_sub">
+                                <li><a href="#">국내지점/사무소</a></li>
+                                <li><a href="#">해외법인</a></li>
+                                <li><a href="#">해외대리점</a></li>
+                                <li><a href="#">관계사</a></li>
+                                <li><a href="#">Contact Us</a></li>
+                            </ol>
+                        </li>
+                        <li>
+                            <a href="#">전자공고</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="visual">
+        <h2 class="title">세계 물류의 중심에서<br/>해상 물류의 표준을 만들다</h2>
+        <div class="dim"></div>
+    </section>
+
+    <section class="sec2">
+        
+        <div class="txt_wrap">
+            <h4>신뢰 기반 운항 시스템</h4>
+            <h3>다양한 물류 노하우를 바탕으로<br/>최고의 서비스를 제공합니다</h3>
+            <p>정기선 서비스 선사의 선두 주자로서 <span>70여년 동안 축적된<br/>다양한 물류 노하우를 바탕으로 </span>고객 만족을 위해 끊임없이 변모하고 있습니다.</p>
+        </div>
+
+        <div class="img_wrap">
+            <img src="img/sec2.png" alt="KMTC">
+        </div>
+
+    </section>
+
+    <section class="sec3" data-aos="fade-up">
+
+        <div class="wrap">
+            <div class="txt_wrap">
+                <h3>Business</h3>
+                <p>고려해운은 <span>정확한 운항 스케줄과 신속·안전한 화물 운송을 위한   통합 전산 관리체계를 구축하여<br/></span>안정적인 정기선 서비스를 제공하고 고객 만족을 최우선으로 하고 있습니다.</p>
+            </div>
+        </div>
+        <ul class="con_wrap">
+            <li>
+                <p>항로소개</p>
+                <img src="img/service_menu1.jpg" alt="항로소개">
+            </li>
+            <li>
+                <p>선박정보</p>
+                <img src="img/service_menu2.jpg" alt="선박정보">
+            </li>
+            <li>
+                <p>컨테이너 정보</p>
+                <img src="img/service_menu3.jpg" alt="컨테이너 정보">
+            </li>
+            <li>
+                <p>글로벌 네트워크</p>
+                <img src="img/service_menu4.jpg" alt="글로벌 네트워크">
+            </li>
+        </ul>
+
+    </section>
+
+    <section class="sec4">
+
+        <div class="wrap">
+            <div class="txt_wrap">
+                <h3>Service Menu</h3>
+            </div>
+            <ul class="service_menu">
+                <li>
+                    <p>스케줄 조회</p>
+                    <div class="arrow">
+                        <img src="img/arrow.png" alt="더보기">
+                        <img src="img/arrow_w.png" alt="더보기">
+                    </div>
+                </li>
+                <li>
+                    <p>화물 추적</p>
+                    <div class="arrow">
+                        <img src="img/arrow.png" alt="더보기">
+                        <img src="img/arrow_w.png" alt="더보기">
+                    </div>
+                </li>
+                <li>
+                    <p>영업/업무 담당자</p>
+                    <div class="arrow">
+                        <img src="img/arrow.png" alt="더보기">
+                        <img src="img/arrow_w.png" alt="더보기">
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+    </section>
+
+    <section class="sec5">
+
+        <div class="wrap">
+            <div class="txt_wrap">
+                <h3>Vessels</h3>
+                <p>고려해운의 선박 정보를 알려드립니다.</p>
+            </div>
+            <ul class="vessels_info">
+                <li>
+                    <div class="line"></div>
+                    <p class="num" data-target="50">0</p>
+                    <p class="sub_info">FLEET</p>
+                </li>
+                <li>
+                    <div class="line"></div>
+                    <p class="num" data-target="99373">0</p>
+                    <p class="sub_info">TUE TOTAL</p>
+                </li>
+                <li>
+                    <div class="line"></div>
+                    <p class="num" data-target="985747">0</p>
+                    <p class="sub_info">GRT TOTAL</p>
+                </li>
+                <li>
+                    <div class="line"></div>
+                    <p class="num" data-target="1234283">1000000</p>
+                    <p class="sub_info">DWT TOTAL</p>
+                </li>
+            </ul>
+        </div>
+
+    </section>
+
+    <section class="sec6">
+        <div class="wrap">
+            <div class="txt_wrap">
+                <h3>News & Notice</h3>
+                <p>고려해운의 새로운 소식을 안내 드립니다.</p>
+            </div>
+
+            <ul class="con_wrap">
+                <li class="left">
+                    <div class="top_menu">
+                        <ul class="menu_list">
+                            <li>Notice</li>
+                            <li></li>
+                            <li>News</li>
+                        </ul>
+                        <ul class="menu_more">
+                            <li>More</li>
+                            <li><img src="img/arrow_right.png" alt="더 보러가기"></li>
+                        </ul>
+                    </div>
+
+                    <div class="bottom_menu">
+                        <ul class="notice">
+                            <li>
+                                <div class="date">
+                                    <p>05.23</p>
+                                    <p>2025</p>
+                                </div>
+                                <div class="tab_title">[서비스 항로] 미국 (APX 항로) 서비스 신규 개설 안내</div>
+                            </li>
+                            <li>
+                                <div class="date">
+                                    <p>05.23</p>
+                                    <p>2025</p>
+                                </div>
+                                <div class="tab_title">일본 GOLDEN WEEK 스페셜화물 임시 선적제한 안내</div>
+                            </li>
+                            <li>
+                                <div class="date">
+                                    <p>05.22</p>
+                                    <p>2025</p>
+                                </div>
+                                <div class="tab_title">멕시코 신규 서비스 (AMX 항로) 개시 안내</div>
+                            </li>
+                        </ul>
+                        <ul class="news">
+                            <li>
+                                <div class="date">
+                                    <p>05.22</p>
+                                    <p>2025</p>
+                                </div>
+                                <div class="tab_title">[서비스 항로] 미국 (APX 항로) 서비스 신규 개설 안내</div>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="right">
+                    <div class="con_title">
+                        <p>채용정보</p>
+                        <p>여러분의 비전이 되는 고려해운이 되겠습니다.</p>
+                        <p class="more_btn"><a href="#">자세히 보기</a></p>
+                    </div>
+                    <div class="dim"></div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="sec7">
+        <div class="slider">
+            <div class="track">
+                <img src="img/cooper_1.jpg" alt="협력사">
+                <img src="img/cooper_2.jpg" alt="협력사">
+                <img src="img/cooper_3.jpg" alt="협력사">
+                <img src="img/cooper_4.jpg" alt="협력사">
+                <img src="img/cooper_5.jpg" alt="협력사">
+                <img src="img/cooper_6.jpg" alt="협력사">
+                <img src="img/cooper_7.jpg" alt="협력사">
+                <img src="img/cooper_8.jpg" alt="협력사">
+                <img src="img/cooper_9.jpg" alt="협력사">
+                <img src="img/cooper_10.jpg" alt="협력사">
+                <img src="img/cooper_11.jpg" alt="협력사">
+                <img src="img/cooper_12.jpg" alt="협력사">
+                <img src="img/cooper_13.jpg" alt="협력사">
+                <img src="img/cooper_14.jpg" alt="협력사">
+                <img src="img/cooper_15.jpg" alt="협력사">
+                <img src="img/cooper_16.jpg" alt="협력사">
+            </div>
+
+            <div class="track">
+                <img src="img/cooper_1.jpg" alt="협력사">
+                <img src="img/cooper_2.jpg" alt="협력사">
+                <img src="img/cooper_3.jpg" alt="협력사">
+                <img src="img/cooper_4.jpg" alt="협력사">
+                <img src="img/cooper_5.jpg" alt="협력사">
+                <img src="img/cooper_6.jpg" alt="협력사">
+                <img src="img/cooper_7.jpg" alt="협력사">
+                <img src="img/cooper_8.jpg" alt="협력사">
+                <img src="img/cooper_9.jpg" alt="협력사">
+                <img src="img/cooper_10.jpg" alt="협력사">
+                <img src="img/cooper_11.jpg" alt="협력사">
+                <img src="img/cooper_12.jpg" alt="협력사">
+                <img src="img/cooper_13.jpg" alt="협력사">
+                <img src="img/cooper_14.jpg" alt="협력사">
+                <img src="img/cooper_15.jpg" alt="협력사">
+                <img src="img/cooper_16.jpg" alt="협력사">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap">
+            <ul class="footer_menu">
+                <li><a href="#">회사소개</a></li>
+                <li><a href="#">서비스 항로</a></li>
+                <li><a href="#">채용정보</a></li>
+                <li><a href="#">해운정보</a></li>
+                <li><a href="#">네트워크</a></li>
+                <li><a href="#">전자공고</a></li>
+            </ul>
+            <div class="footer_line"></div>
+            <ul class="term">
+                <li><a href="#">개인정보취급방침</a></li>
+                <li>|</li>
+                <li><a href="#">이메일 무단수집거부</a></li>
+                <li>|</li>
+                <li><a href="#">고려해운 e-Brochure</a></li>
+                <li>|</li>
+                <li><a href="#">Contact Us</a></li>
+                <li>|</li>
+                <li><a href="#">Site Map</a></li>
+            </ul>
+            <div class="info">
+                <p>고려해운 : 서울특별시 중구 남대문로 63 한진빌딩 15층</p>
+                <p>대표전화 : 02-311-6114</p>
+            </div>
+            <div class="copyright">COPYRIGHT © 2017 KOREA MARINE TRANSPORT CO. LTD, ALL RIGHTS RESERVED</div>
+            <div class="family_site">
+                <p>FAMILY SITE</p>
+                <div class="f_arrow"><img src="img/f_arrow.png" alt="더보기"></div>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
